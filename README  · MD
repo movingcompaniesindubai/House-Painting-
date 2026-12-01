@@ -1,0 +1,13 @@
+# House Painting Company Dubai
+
+Luxury, animated landing page targeting the keyword **"house painting company dubai"**.
+
+## Files
+- `index.html` – main page (1000+ word SEO article, responsive images with ALT text, gold/navy luxury theme, scroll animations)
+- `robots.txt` – allows all crawlers and points to the sitemap
+- `sitemap.xml` – sitemap for https://paintersofdubai.com/
+- `README.md` – this file
+
+## Deployment
+Upload all files to the website root so they are reachable at `/index.html`, `/robots.txt` and `/sitemap.xml`.
+Submit `https://paintersofdubai.com/sitemap.xml` in Google Search Console.
